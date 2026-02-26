@@ -7,6 +7,7 @@ const buttonTotalPrice = document.querySelector(".totalPrice")
 const buttoonFilter = document.querySelector(".filterAll")
 
 
+// Função para ao clicar no botão Mostrar tudo, mostrar todos os produtos do menu utilizando a função ForEach.
 
 function showAll() {
     let myList = " ";
@@ -55,6 +56,7 @@ function totalPrice() {
         </li>`
 
 }
+// Função para ao clicar no botão Filtrar, mostrar apenas os produtos veganos.
 
 function filterAll() {
     const veganProducts = menuOptions.filter(product => product.vegan).map(product => `
